@@ -1,0 +1,16 @@
+Personal Performance OS
+
+This project is derived from LifeXP, an MIT-licensed project:
+https://github.com/mbaffour/lifexp
+
+The upstream LifeXP copyright notice and full MIT licence are preserved in
+`LICENSE`. The upstream copyright notice is:
+Copyright (c) 2026 LifeXP contributors
+
+Personal Performance OS branding, product identity, original visual-design
+work, documentation, and other original contributions by Norat Kumawat are
+identified in `COPYRIGHT.md`. This attribution does not claim ownership of
+LifeXP's pre-existing code or third-party materials.
+
+Third-party dependencies and assets may carry separate notices and licence
+terms. Those terms remain applicable.

@@ -1,0 +1,194 @@
+# Personal Performance OS
+
+**Set a mission. Do the work. Measure progress.**
+
+Personal Performance OS is a customizable, local-first personal performance app for habits, time, to-dos, timetables, life metrics, reports, and gamified personal analytics. It is built to feel like a clean RPG dashboard for real life while staying private, local-first, exportable, and practical.
+
+## Open-source attribution
+
+Personal Performance OS is a modified derivative of [LifeXP](https://github.com/mbaffour/lifexp), distributed under the MIT License. The original copyright notice and full license are retained in `LICENSE`; see `NOTICE` for a short provenance note. The rebrand and visual changes do not remove the upstream license obligations.
+
+## Features
+
+- **1.14:** The quick box understands what people actually type: “i weigh 181 lbs”, “slept 7h30”, “had pizza for lunch”, “worked out yesterday”, “poop type 4”, “remind me to call mum tomorrow at 5”.
+- **1.13:** Quarter and half year reviews beside week, month and year, with totals for what you count and spend, and a note on Today when a month, quarter or half year is ready. Hold a check to fill a counted habit at once.
+- **1.12:** What you ate, bloating and stomach pain as ready choices. Tap a tag to see how those days compare, and links now cover what poops are like. A doctor's page that reads well on a phone, an icon and colour for every metric, classes that run every other week and end with the term, to-dos inside the day and week plan, and awards that no longer stop you mid-log.
+- **1.11:** Habits in your own order and groups, one line for what you forgot yesterday, a Good day button for habits to break, tags on entries, links from one day to the next, metrics in your own order, and Undo in more places.
+- **1.10:** opens twice as fast, pages move without a flash, sheets pull down, rows glide. Typed days and times are understood ("next friday", "sep 15 3pm"), night shifts, repeating blocks and a week view. A health report with your own words and a one-page summary, charts drawn by real dates, a question when a weight looks like a typing slip, money in your currency, and mood in words.
+- **1.9:** pictures to share: any habit, metric, streak, award, level or your year, as a story, square or wide picture, or as a see-through sticker for your own photo. Private things are only on a picture you open for exactly that.
+- **1.8.1:** every page works at double text size, clearer disabled arrows, settings in a better order, and sync copes with devices whose clocks differ.
+- **1.8:** sync between your devices, locked with a code only they have. No account, and it works offline.
+- **1.7.2:** opening the sample from the front page can no longer replace your own records.
+- **1.7.1:** quick double taps save once, today's quests stay put, date fields cope with a year being typed, merging an older backup keeps the newer entries, and better names for screen readers.
+- **1.7:** one box to log, plan, time or find anything (Ctrl K), Undo on every log, a theme that follows your device, your own categories, a much smaller first download, and a new front page.
+- **1.6:** a proper Review page with week, month and year, a picture to share, calendar colours, and rewards for your coins.
+- **1.5:** quick add, repeating to-dos and left-over to-dos in the planner, a timetable for any day, and timers that keep going when you leave the page.
+- **1.4:** habits on any schedule, habits to break, any-day editing with notes, time off, a report for a doctor, import from other apps, and safer backups.
+- **1.2 redesign:** a calm, professional interface (neutral surfaces, one accent colour, sentence case, one icon set), a Today screen that holds only today, and a stronger game layer: streaks with freezes, three daily quests with a perfect-day bonus and a weekly quest, awards that unlock on their own, mastery tiers, a rank road and level-up cards. See `DESIGN.md`.
+- Landing page, app dashboard, blog/user guide, and feedback page.
+- Habits for every day, some days, a number of times a week or every few days, with amounts, skips, pause/archive, and a year view.
+- Strength next to streaks: it climbs when you do a habit and only dips when you miss.
+- Habits to break: days since, best run, slips with what set them off, and money saved.
+- Any past day can be opened, corrected and given a note. Notes are searchable.
+- Time off, so a holiday or an illness does not end a streak.
+- Habit reminders through your own calendar app.
+- Setup asks what you want to track, or shows the app with sample data.
+- Planner with quick add (“Call the bank friday !”), repeating to-dos, steps, priorities, and left-over to-dos that move to today in one tap. A timetable for any day, which can be copied from an earlier one.
+- Time tracker with a timer you can start late, stop late and correct, entries you can edit, tags, notes, and category summaries.
+- Focus sessions with breaks that keep going on other pages, after a reload or with the app closed, and an optional notification.
+- Life Metrics tracker for weight, sleep, mood, water, caffeine, symptoms, expenses, poops, and anything else you add, with one-tap ideas like coffees, showers and headaches.
+- Logging that fits the thing: one tap for what you count, a number that starts at your last weigh-in, 1 to 10 for mood, and optional shapes for poops. Entries can be edited, deleted or added for a past day.
+- An analytics page for every metric and habit: averages, change, usual time, longest wait, day of the week, time of day, and what tends to go with it, over 7 days to all time.
+- Weight goal, 7-day average line, and lbs or kg with past entries converted.
+- Calendar view for habits, time, planner items, metrics, and XP by day.
+- Analytics dashboard with a card for everything you track, links between things logged on the same days, charts and heatmaps, and careful insight wording.
+- Achievements, quests, levels, XP, coins, ranks, and adjustable gamification settings.
+- A plain report for a doctor, with only the metrics you choose.
+- Review page: look back at a week, a month, a year or any dates, compare, add your own words, print, or share a picture.
+- Calendar by month or year for all habits, one habit or one metric.
+- Rewards you choose yourself, paid for with coins.
+- Import from CSV files laid out like Daylio or Loop Habit Tracker exports, or any sheet with a date column, with a preview and an undo.
+- Data Backup / Restore with full JSON backup, CSV exports, import preview, merge/replace mode, and strong clear-data confirmation.
+- A local name, stored only in the browser.
+- Your own categories, with colours. Removing one moves its items to another.
+- Eight looks: match device, light, dark, paper, midnight, forest, ocean and sunset.
+- GitHub Pages ready as a static browser app, with manifest and service worker support for installable/offline use after first load.
+- GitHub Pages deployment workflow and issue templates.
+
+## Landing page
+
+The public landing page uses an original responsive dashboard illustration built with React and CSS. It does not reuse the upstream LifeXP product screenshots.
+
+## Tech Stack
+
+- React
+- Vite
+- TypeScript
+- Dexie.js / IndexedDB
+- Recharts
+- Lucide React
+- React Router
+- CSS design system
+- GitHub Pages
+
+## Data Privacy
+
+Personal Performance OS has no accounts. All data is stored in the browser with IndexedDB, and stays on your device unless you export it or turn on sync.
+
+Sync is optional. The first device makes a random code, and every record is encrypted with it (AES-256-GCM) before it leaves the device. The server stores scrambled records with scrambled names. It can see how many there are, how big they are and when they changed, but not what they say. The server is a small Cloudflare Worker that you can run yourself for free: see [sync-server](sync-server/README.md).
+
+Important: browser storage can be cleared by the browser or device maintenance tools. Use the Backup page regularly.
+
+## Installation
+
+```bash
+npm install
+```
+
+## Local Development
+
+```bash
+npm run dev
+```
+
+Then open the Vite URL shown in the terminal.
+
+## Hosted Browser Access
+
+The project can be hosted on GitHub Pages after configuring the repository name and deployment base path for your own GitHub repository.
+
+Once deployed, you can open that URL from any browser. The app shell is static and can be cached by the included service worker after the first visit. Your actual Personal Performance OS data is still stored locally in each browser profile, so turn on sync, or use Backup / Restore, when moving between devices or browsers.
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## GitHub Pages Deployment
+
+This repository is configured for the GitHub repository `personal-performance-os`. Vite builds assets with the `/personal-performance-os/` base path so the app works from the GitHub Pages project URL.
+
+After creating `https://github.com/<YOUR_GITHUB_USERNAME>/personal-performance-os` and pushing this project to the `main` branch:
+
+1. Open the repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+4. Open the **Actions** tab and wait for **Deploy Personal Performance OS to GitHub Pages** to finish successfully.
+5. Your site will be available at `https://<YOUR_GITHUB_USERNAME>.github.io/personal-performance-os/`.
+
+Every subsequent push to `main` triggers a new build and deployment. You can also start a deployment manually from **Actions → Deploy Personal Performance OS to GitHub Pages → Run workflow**.
+
+The GitHub Actions workflow runs `npm ci` and `npm run build`, then publishes the `dist` folder. No local development server is needed for the published site.
+
+## Backup and Export
+
+Use **Data Backup / Restore** inside the app to:
+
+- Export all data as JSON.
+- Import a Personal Performance OS JSON backup.
+- Choose merge or replace mode.
+- Export habits, habit completions, time entries, to-dos, timetable blocks, metrics, metric logs, achievements, and reports as CSV.
+- Clear all local data with strong confirmation.
+
+The full backup includes:
+
+- `schemaVersion`
+- `exportedAt`
+- `appVersion`
+- `habits`
+- `habitCompletions`
+- `timeEntries`
+- `todoItems`
+- `timetableBlocks`
+- `categories`
+- `metricDefinitions`
+- `metricLogs`
+- `routines`
+- `routineLogs`
+- `achievements`
+- `xpTransactions`
+- `quests`
+- `settings`
+- `userProfile`
+- `userStats`
+- `reports`
+- `rewards`
+- `dayNotes`
+
+## How to Report Bugs
+
+Use the Feedback page or open:
+
+```text
+https://github.com/mbaffour/lifexp/issues/new/choose
+```
+
+Include:
+
+- What happened.
+- What you expected.
+- Browser/device/OS.
+- Screenshots if possible.
+- No private exported data unless anonymized.
+
+## Roadmap
+
+- Custom dashboard widget ordering.
+- More report templates.
+- Richer correlation explorer.
+
+## Limitations
+
+- Data is local to the browser profile and device unless exported.
+- Running timers, reminders, the theme and sounds stay with each device when sync is on.
+- A lost sync code cannot be recovered. Any device that is still connected can show it.
+- Browser storage can be cleared by the browser or user.
+- Some advanced gamification and correlation features are intentionally lightweight in this first production-ready build.
+
+## Licensing and attribution
+
+This repository is derived from LifeXP. The upstream MIT licence and its original copyright notice are retained in `LICENSE`; do not remove them when copying or redistributing the project. See `NOTICE` for provenance and `COPYRIGHT.md` for the scope of the copyright notice covering original Personal Performance OS contributions by Norat Kumawat.
+
+No separate proprietary or restrictive licence is being declared for Personal Performance OS at this time. Third-party dependencies and assets may have their own licence terms, which must also be respected. Review all notices before public redistribution or commercial release.
